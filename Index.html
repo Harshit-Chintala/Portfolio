@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harshit | Portfolio</title>
+  <style>
+    /* Google Font */
+    @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Roboto', sans-serif;
+    }
+
+    body {
+      background: #f8fafc;
+      color: #1e293b;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #0f172a;
+      padding: 20px 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    header h1 {
+      font-size: 24px;
+      color: #38bdf8;
+    }
+
+    nav a {
+      color: #f1f5f9;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    section {
+      padding: 60px 12%;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 100px 20px;
+      background: #e2e8f0;
+      border-radius: 10px;
+    }
+
+    .hero h2 {
+      font-size: 36px;
+      margin-bottom: 15px;
+      color: #0f172a;
+    }
+
+    .hero p {
+      font-size: 18px;
+      max-width: 700px;
+      margin: 0 auto;
+      color: #334155;
+    }
+
+    h2.section-title {
+      font-size: 28px;
+      margin-bottom: 25px;
+      color: #0f172a;
+      text-align: center;
+      border-bottom: 3px solid #38bdf8;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    .content {
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .skills-list, .project-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #ffffff;
+      padding: 20px;
+      border-radius: 10px;
+      border: 1px solid #cbd5e1;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    .contact form {
+      max-width: 600px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .contact input, .contact textarea {
+      margin: 10px 0;
+      padding: 12px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      outline: none;
+    }
+
+    .contact button {
+      padding: 12px;
+      background: #0f172a;
+      border: none;
+      border-radius: 8px;
+      color: #ffffff;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .contact button:hover {
+      background: #334155;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #0f172a;
+      color: #f1f5f9;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Harshit</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Harshit | B.Tech Student</h2>
+    <p>A dedicated Information Technology student at Vignan College with strong fundamentals in programming (Java, Python, C++, C) and an interest in problem-solving, web development, and software engineering.</p>
+  </section>
+
+  <section id="about">
+    <div class="content">
+      <h2 class="section-title">About Me</h2>
+      <p>I am Harshit, currently pursuing my B.Tech in Information Technology at Vignan College.  
+      My academic journey is driven by curiosity and passion for technology.  
+      I enjoy learning programming languages, exploring algorithms, and applying my skills to real-world projects.  
+      My long-term goal is to excel as a software engineer and contribute to innovative solutions in the tech industry.</p>
+    </div>
+  </section>
+
+  <section id="skills" class="skills">
+    <div class="content">
+      <h2 class="section-title">Skills</h2>
+      <div class="skills-list">
+        <div class="card"><strong>Programming:</strong> Java, Python, C++, C</div>
+        <div class="card"><strong>Web Development:</strong> HTML, CSS, JavaScript (Basics)</div>
+        <div class="card"><strong>Problem Solving:</strong> Data Structures, Algorithms</div>
+        <div class="card"><strong>Tools:</strong> Git, VS Code</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="projects">
+    <div class="content">
+      <h2 class="section-title">Projects</h2>
+      <div class="project-list">
+        <div class="card">
+          <h3>Portfolio Website</h3>
+          <p>A responsive personal portfolio website showcasing my skills, education, and projects.</p>
+        </div>
+        <div class="card">
+          <h3>Habit Tracker (C Program)</h3>
+          <p>A program built using loops in C to log weekly task completion for productivity tracking.</p>
+        </div>
+        <div class="card">
+          <h3>ASCII to Music Converter</h3>
+          <p>A fun project that converts user input into corresponding musical notes using C functions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="education" class="education">
+    <div class="content">
+      <h2 class="section-title">Education</h2>
+      <div class="card">
+        <h3>B.Tech in Information Technology</h3>
+        <p>Vignan College, Telangana</p>
+        <p>2nd Year, 1st Semester</p>
+        <p>CGPA: (Add if you want)</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="content">
+      <h2 class="section-title">Contact Me</h2>
+      <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="5" placeholder="Your Message"></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Harshit | Vignan B.Tech Student</p>
+  </footer>
+
+</body>
+</html>
